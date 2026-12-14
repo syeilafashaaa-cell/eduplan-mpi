@@ -1,0 +1,6 @@
+{
+  "name": "EduPlan MPI",
+  "description": "Platform perencanaan dan modul pembelajaran interaktif (MPI) dengan sistem autentikasi aman berbasis peran untuk Admin, Guru, dan Siswa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
